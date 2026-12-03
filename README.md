@@ -10,6 +10,18 @@ I'm an AI Product Designer at IVADO Labs, working with PMs, engineers and data s
 
 ---
 
+## Claude skills for designers: free to use
+
+👋 Welcome to my GitHub. This repo holds my portfolio site, and I also use it to share the Claude skills I build for designers. Take them, use them, and adapt them to your team.
+
+| Skill | What it does | |
+|---|---|---|
+| **[/design-kickoff](skills/design-kickoff/)** | A first-day guide for designers bringing AI into their process. A short form sets up a Claude Project with your project's context, links and working rules, then gives you starter prompts for your design phase. | [⬇ Download](https://github.com/mihaitocitu/Showcase/raw/main/skills/design-kickoff.skill) |
+
+**To install:** download the `.skill` file, then in Claude go to **Customize → Skills → + → Create skill → Upload a skill**. [All skills →](skills/)
+
+---
+
 ## Selected work
 
 | Project | Domain | AI model | Result |
@@ -37,7 +49,7 @@ The site's Timeline view goes all the way back to 2000.
 - **Design that explains the model.** Every project card names the model behind it, because in AI products the model shapes the experience as much as the interface does.
 - **Tools for my own team.** I build Claude skills that speed up research, documentation and prototyping:
   - `/create-slidedeck` and `/create-diagram` - on-brand decks and diagrams from one design system, used across the company
-  - `/project-kickoff` and `/design-checkpoint` - project setup, missing-source checks and suggested methods
+  - [`/design-kickoff`](skills/design-kickoff/) and `/design-checkpoint` - project setup, missing-source checks and suggested methods (`/design-kickoff` is public and free to use)
   - `/prototype-audit` - consistency, data sources, Nielsen Norman heuristics and accessibility
   - `/*-log` - user sessions, tests and design decisions documented straight to Confluence
 
@@ -61,6 +73,7 @@ The site itself is a small design project. It's styled like a technical spec she
 | `farepoint-case-study.html` | FarePoint case study |
 | `style.css` | Shared base styles and fonts (each page also has its own styles inline) |
 | `assets/` | Images, icons, logos and the resume PDF |
+| `skills/` | Public Claude skills, each as a readable folder plus a `.skill` download |
 
 ---
 

@@ -102,6 +102,9 @@ body{font-family:var(--sans);color:var(--body);letter-spacing:.02em}
 .note .ic img.wide{width:auto;height:14px}
 .note h3{font-family:var(--serif);font-weight:500;font-size:24px;line-height:30px;letter-spacing:.01em;color:var(--body)}
 .note .hd .lbl{margin-left:4px}
+.note h3 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:var(--faint);text-underline-offset:5px}
+.note h3 a:hover{text-decoration-color:currentColor}
+.note h3 .ext{font-family:var(--sans,Inter,sans-serif);font-size:16px;margin-left:6px;color:var(--muted);display:inline-block;transform:translateY(-6px)}
 .note p{margin-top:12px;font-size:16px;line-height:24px;color:var(--body)}
 .recent-note{margin:0 auto 160px;max-width:720px;text-align:center;font-size:16px;line-height:24px;color:var(--body)}
 .recent-note label{cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--faint)}
@@ -179,7 +182,8 @@ body:has(#tl-full:checked) .sw .knob{left:14px}
 <div class="wrap">
 <span class="nm">Mihai Tocitu</span><span class="ns hm">/</span><span class="ng hm">Product designer</span><span class="ns hm">/</span><span class="ng hm">Montreal</span><span class="ns">/</span>
 <a href="assets/Mihai-Tocitu-resume-EN.pdf">Resume</a><span class="ns">/</span>
-<a href="https://www.linkedin.com/in/mihaitocitu/" target="_blank" rel="noopener"><img src="assets/icons/linkedin.svg" alt="">LinkedIn</a>
+<a href="https://www.linkedin.com/in/mihaitocitu/" target="_blank" rel="noopener"><img src="assets/icons/linkedin.svg" alt="">LinkedIn</a><span class="ns">/</span>
+<a href="https://github.com/mihaitocitu" target="_blank" rel="noopener"><img src="assets/icons/github.svg" alt="">GitHub</a>
 <label for="tl-full" class="sw">
 <span class="lp">Recent projects</span>
 <span class="track" aria-hidden="true"><span class="knob"></span></span>
@@ -284,7 +288,7 @@ body:has(#tl-full:checked) .sw .knob{left:14px}
 <div class="notes">
 <div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/create-slidedeck</h3><span class="lbl">Design system + Org skill</span></div>
 <p>On-brand decks from Markdown, a previous deck or a prompt - so every deck in the company stays consistent.</p></div>
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/project-kickoff</h3><span class="lbl">Team skill</span></div>
+<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3><a href="https://github.com/mihaitocitu/skills/tree/main/design-kickoff" target="_blank" rel="noopener">/design-kickoff<span class="ext" aria-hidden="true">↗</span></a></h3><span class="lbl">Public skill · GitHub</span></div>
 <p>Sets up a project with designer rules, links to every resource and generated project instructions.</p></div>
 <div class="note"><div class="hd"><span class="ic"><img src="assets/icons/maven.svg" alt=""></span><h3>Maven AI-Powered UX Design certification</h3><span class="lbl">2026 - July</span></div>
 <p>The complete mindset and product design process upgrade.</p></div>
