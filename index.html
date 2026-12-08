@@ -106,6 +106,15 @@ body{font-family:var(--sans);color:var(--body);letter-spacing:.02em}
 .note h3 a:hover{text-decoration-color:currentColor}
 .note h3 .ext{font-family:var(--sans,Inter,sans-serif);font-size:16px;margin-left:6px;color:var(--muted);display:inline-block;transform:translateY(-6px)}
 .note p{margin-top:12px;font-size:16px;line-height:24px;color:var(--body)}
+/* Claude Skills project: two framed screenshots and two buttons */
+.vis.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:16px}
+.vis.duo img.shot{aspect-ratio:442/500}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.btns .btn{margin-top:0}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ghost img{width:16px;height:16px}
+.btn.ghost:hover,.btn.ghost:focus-visible{background:#f3f3f3;color:var(--ink)}
+.btn.ghost:hover img,.btn.ghost:focus-visible img{filter:none}
 .recent-note{margin:0 auto 160px;max-width:720px;text-align:center;font-size:16px;line-height:24px;color:var(--body)}
 .recent-note label{cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--faint)}
 
@@ -240,14 +249,18 @@ body:has(#tl-full:checked) .sw .knob{left:14px}
 </div>
 </article>
 
-<div class="row minor">
-<div class="notes">
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/design-checkpoint</h3><span class="lbl">Team skill</span></div>
-<p>Checks the kick-off sources, flags what's missing and suggests next steps, methods and workshops.</p></div>
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/create-diagram</h3><span class="lbl">Design system + Org skill</span></div>
-<p>Themed diagrams from the slide deck design system - process maps, user journeys, digital twins.</p></div>
+<section id="skills" class="skills" aria-labelledby="skills-h">
+<div class="row">
+<div class="vis duo"><img class="shot" src="assets/skills-live@2x.png" width="442" height="500" alt="Walkthrough Companion live view: talking points by page, a still-to-cover list and question counts"><img class="shot" src="assets/skills-summary@2x.png" width="442" height="500" alt="Walkthrough Companion summary: points covered, must-say missed, questions by point"></div>
+<div class="card">
+<span class="lbl">Org + designer skills<span class="sl">/</span><span class="mdl">Claude</span></span>
+<h2 id="skills-h">Claude Skills</h2>
+<p class="desc"><b>A library of Claude skills for designers and the whole org</b> - shared design systems for decks and diagrams, skills for every design phase, and public skills any designer can use.</p>
+<div class="meta"><span class="lbl">Role</span><span class="v">Designed and built, 8 skills</span><span class="lbl">Stack</span><span class="v apps"><span class="app"><img src="assets/icons/claude.svg" alt="">Claude</span><span class="app"><img src="assets/icons/github.svg" alt="">GitHub</span></span></div>
+<div class="btns"><a class="btn" href="claude-skills.html">Read more <img src="assets/icons/arrow.svg" alt=""></a><a class="btn ghost" href="https://github.com/mihaitocitu/skills" target="_blank" rel="noopener"><img src="assets/icons/github.svg" alt="">Skills on GitHub</a></div>
 </div>
 </div>
+</section>
 
 <article class="row">
 <div class="vis"><img class="shot noframe" src="assets/bower.png" alt="Bower scenario planning and IPL creation"></div>
@@ -261,15 +274,6 @@ body:has(#tl-full:checked) .sw .knob{left:14px}
 </div>
 </article>
 
-<div class="row minor">
-<div class="notes">
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/prototype-audit</h3><span class="lbl">Team skill</span></div>
-<p>Audits prototype consistency, data sources and links - plus Nielsen Norman heuristics and accessibility.</p></div>
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/*-log</h3><span class="lbl">Team skill</span></div>
-<p>Documents user sessions, tests, test plans and design decisions straight to Confluence.</p></div>
-</div>
-</div>
-
 <article class="row">
 <div class="vis"><img class="shot crop" src="assets/674e346c5b335bd647c10db31b48ea4b400bc433-5sbv5esO.png" alt="Warden request workspace"></div>
 <div class="card">
@@ -282,18 +286,7 @@ body:has(#tl-full:checked) .sw .knob{left:14px}
 </div>
 </article>
 
-<p class="recent-note"><label for="tl-full">Switch to Timeline</label> for earlier projects, Claude skills and certifications - back to 2011.</p>
-
-<div class="row minor">
-<div class="notes">
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3>/create-slidedeck</h3><span class="lbl">Design system + Org skill</span></div>
-<p>On-brand decks from Markdown, a previous deck or a prompt - so every deck in the company stays consistent.</p></div>
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/claude.svg" alt=""></span><h3><a href="https://github.com/mihaitocitu/skills/tree/main/design-kickoff" target="_blank" rel="noopener">/design-kickoff<span class="ext" aria-hidden="true">↗</span></a></h3><span class="lbl">Public skill · GitHub</span></div>
-<p>Sets up a project with designer rules, links to every resource and generated project instructions.</p></div>
-<div class="note"><div class="hd"><span class="ic"><img src="assets/icons/maven.svg" alt=""></span><h3>Maven AI-Powered UX Design certification</h3><span class="lbl">2026 - July</span></div>
-<p>The complete mindset and product design process upgrade.</p></div>
-</div>
-</div>
+<p class="recent-note"><label for="tl-full">Switch to Timeline</label> for earlier projects - back to 2011.</p>
 
 <section class="era-row minor">
 <h2>2024 – 2026</h2>
@@ -308,9 +301,7 @@ body:has(#tl-full:checked) .sw .knob{left:14px}
 <h2>2021 – 2024</h2>
 <div class="era-grid">
 <div class="pj"><span class="lbl">Rules · triggers · workflows<span class="sl">/</span><span class="mdl">Rules engine</span></span><img class="shot" src="assets/jira.png" alt="Jira automation rule builder"><h3>Jira automation</h3><p>A when/if/then automation builder for Jira, flexible enough for no-code basics or power-user, code-backed workflows - adopted by HubSpot, LinkedIn, and other large enterprise teams.</p></div>
-<div class="pj"><span class="lbl">Tasks · schedules · runsheets<span class="sl">/</span><span class="mdl">Real-time data</span></span><img class="shot" src="assets/site-tasks.png" alt="Site tasks calendar cards"><h3>Site tasks</h3><p>A custom calendar view giving security officers and dispatch admins real-time visibility into tasks, schedules, and runsheet status - built for fast reaction to critical situations.</p></div>
-
-<div class="pj"><span class="lbl">Learning</span><span class="logoshot" aria-hidden="true"><img src="assets/google-logo.svg" alt=""></span><h3>Google UX Pro certification</h3><p>Strengthening fundamentals with Google’s own product design approach.</p></div></div>
+<div class="pj"><span class="lbl">Tasks · schedules · runsheets<span class="sl">/</span><span class="mdl">Real-time data</span></span><img class="shot" src="assets/site-tasks.png" alt="Site tasks calendar cards"><h3>Site tasks</h3><p>A custom calendar view giving security officers and dispatch admins real-time visibility into tasks, schedules, and runsheet status - built for fast reaction to critical situations.</p></div></div>
 </section>
 
 <section class="era-row minor">
